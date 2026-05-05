@@ -67,7 +67,7 @@ async function main() {
 
   // ─── BURN STATS ─────────────────────────────────────────────────
   const burns = await client.getBurnStats();
-  console.log(`\n  Total $SOMA burned: ${burns.totalBurned.toLocaleString()}`);
+  console.log(`\n  Total $SOMAGRAPH burned: ${burns.totalBurned.toLocaleString()}`);
   console.log(`  Total analyses: ${burns.totalAnalyses.toLocaleString()}`);
   console.log(`  24h burn rate: ${burns.burnRate24h.toLocaleString()}`);
 }
